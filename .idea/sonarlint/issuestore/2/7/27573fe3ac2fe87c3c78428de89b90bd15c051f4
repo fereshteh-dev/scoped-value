@@ -1,0 +1,7 @@
+
+[	java:S112"FDefine and throw a dedicated exception instead of using a generic one.(Ø¬ò†
+t	java:S120"ZRename this package name to match the regular expression '^[a-z_]+(\.[a-z_][a-z0-9_]*)*$'.(ãüÖóýÿÿÿÿ
+@	java:S106!"+Replace this use of System.out by a logger.(Î¤þâ
+Q	java:S125'"<This block of commented-out lines of code should be removed.(ð«»Û
+E	java:S106/"+Replace this use of System.out by a logger.(Ú“Çµúÿÿÿÿ
+@	java:S1066"+Replace this use of System.out by a logger.(¾¡Ð™

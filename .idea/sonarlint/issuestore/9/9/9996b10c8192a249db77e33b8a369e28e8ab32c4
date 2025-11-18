@@ -1,0 +1,9 @@
+
+[	java:S112"FDefine and throw a dedicated exception instead of using a generic one.(Ø¬ò†
+t	java:S120"ZRename this package name to match the regular expression '^[a-z_]+(\.[a-z_][a-z0-9_]*)*$'.(ãüÖóıÿÿÿÿ
+c
+java:S2095"MUse try-with-resources or close this "ExecutorService" in a "finally" clause.(Œ²Õº
+3
+java:S5164	"Call "remove()" on "USER_ID".(¯óáÔ
+G
+java:S1602",Remove useless curly braces around statement(¡ó¾ÿÿÿÿÿ
